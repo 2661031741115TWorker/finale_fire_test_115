@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "332753781847",
+    "project_id": "finalefiretest115",
+    "storage_bucket": "finalefiretest115.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:332753781847:android:d911c5e4fef0debc99cf12",
+        "android_client_info": {
+          "package_name": "com.example.finale_fire_test_115"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADW11yjbJbxzLDi2qQTZTV9dcWa3oGp-U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
